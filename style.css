@@ -1,0 +1,110 @@
+/* Google Font (optional but nice) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Global Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a; /* deep navy */
+  color: #e2e8f0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #1e3a8a, #9333ea);
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 500;
+}
+
+.btn-light {
+  background: white;
+  color: #1e3a8a;
+}
+
+.btn-light:hover {
+  background: #e2e8f0;
+}
+
+/* Sections */
+.section {
+  padding: 80px 0;
+}
+
+/* Light section override */
+.bg-light {
+  background: #1e293b !important;
+}
+
+/* Headings */
+h2 {
+  font-weight: 600;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #9333ea;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Project Cards */
+.project-card {
+  background: #1e293b;
+  border: none;
+  border-radius: 15px;
+  color: #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(147, 51, 234, 0.3);
+}
+
+/* Lists */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}
+
+/* Contact */
+#contact p {
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  background: #020617;
+  color: #94a3b8;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
